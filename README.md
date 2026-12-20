@@ -2,7 +2,7 @@
 
 By Chuba Aniwetalu Ogugua.
 
-This follows on from my final-year analysis of Uber pickups. It forecasts Uber trips for each month of 2027.
+This follows on from my final-year analysis of Uber pickups ([read my dissertation](https://github.com/chubaogugua/uber-trips-analysis-nyc/blob/main/DISSERTATION.md)). It forecasts Uber trips for each month of 2027.
 
 **Result:** about 189 million trips, up 2.2% on 2026, with a range of 177 to 200 million.
 
