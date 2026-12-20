@@ -1,0 +1,8 @@
+Method,Average monthly error %,Average yearly error %,Worst yearly error %
+Same as last year,4.7,2.5,7.2
+Last year + 3%,4.6,2.5,5.3
+Recent growth continues,5.8,4.8,9.9
+Half of recent growth,4.5,2.6,5.8
+Exponential smoothing,4.8,4.2,7.2
+Theta,5.4,4.3,10.9
+SARIMA,6.9,6.9,14.5
